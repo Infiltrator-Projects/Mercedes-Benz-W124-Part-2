@@ -1,0 +1,1495 @@
+{
+  "id": "900001124",
+  "repo": "Mercedes-Benz-W124-Part-2",
+  "pack": "W124-Part-2",
+  "series": 124,
+  "brand": "MB",
+  "mark": "W124",
+  "title": "Mercedes-Benz W124 · Part 2",
+  "note": "Mercedes-Benz W124 · Part 2 covers 19 configurations with in-game availability spanning 1985–1996. Individual variants retain their own years, power, speed, weight and capacity.",
+  "description": "Mercedes-Benz W124 · Part 2 covers 19 configurations with in-game availability spanning 1985–1996. Individual variants retain their own years, power, speed, weight and capacity.",
+  "tags": [
+    "2"
+  ],
+  "gears": 4,
+  "rpm": 20,
+  "cylinders": 6,
+  "vehicles": {
+    "s124_200t_1985": {
+      "name": "Mercedes-Benz 200 T (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 200 T (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 80",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        46.58,
+        81.51,
+        133.9,
+        170.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_200t_1986": {
+      "name": "Mercedes-Benz 200 T (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 200 T (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 170",
+        "$MOVEMENT_POWER_KW 77",
+        "$MOVEMENT_EMPTY_WEIGHT 1.450",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1986 1990",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 170,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        46.58,
+        81.51,
+        133.9,
+        170.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_200td_1985": {
+      "name": "Mercedes-Benz 200 TD (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 200 TD (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 150",
+        "$MOVEMENT_POWER_KW 53",
+        "$MOVEMENT_EMPTY_WEIGHT 1.480",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 150,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        41.1,
+        71.92,
+        118.15,
+        150.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_200td_1989": {
+      "name": "Mercedes-Benz 200 TD (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 200 TD (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 150",
+        "$MOVEMENT_POWER_KW 55",
+        "$MOVEMENT_EMPTY_WEIGHT 1.480",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1989 1991",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 150,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        41.1,
+        71.92,
+        118.15,
+        150.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_200te": {
+      "name": "Mercedes-Benz 200 TE (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 200 TE (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 87",
+        "$MOVEMENT_EMPTY_WEIGHT 1.470",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1988 1992",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        49.32,
+        86.3,
+        141.78,
+        180.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_230te": {
+      "name": "Mercedes-Benz 230 TE (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 230 TE (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 97",
+        "$MOVEMENT_EMPTY_WEIGHT 1.500",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1992",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        52.05,
+        91.1,
+        149.66,
+        190.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_250td": {
+      "name": "Mercedes-Benz 250 TD (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 250 TD (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 165",
+        "$MOVEMENT_POWER_KW 66",
+        "$MOVEMENT_EMPTY_WEIGHT 1.520",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 165,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        45.21,
+        79.11,
+        129.97,
+        165.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_300td": {
+      "name": "Mercedes-Benz 300 TD (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 TD (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 80",
+        "$MOVEMENT_EMPTY_WEIGHT 1.570",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1986 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        49.32,
+        86.3,
+        141.78,
+        180.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_300tdturbo_1987": {
+      "name": "Mercedes-Benz 300 TD Turbo (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 TD Turbo (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 105",
+        "$MOVEMENT_EMPTY_WEIGHT 1.620",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1987 1988",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        53.42,
+        93.49,
+        153.6,
+        195.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_300tdturbo_1988": {
+      "name": "Mercedes-Benz 300 TD Turbo (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 TD Turbo (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 108",
+        "$MOVEMENT_EMPTY_WEIGHT 1.620",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1988 1993",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        53.42,
+        93.49,
+        153.6,
+        195.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_300te": {
+      "name": "Mercedes-Benz 300 TE (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 TE (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 215",
+        "$MOVEMENT_POWER_KW 138",
+        "$MOVEMENT_EMPTY_WEIGHT 1.570",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1985 1989",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 215,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        58.9,
+        103.08,
+        169.35,
+        215.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_300te_24": {
+      "name": "Mercedes-Benz 300 TE-24 (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz 300 TE-24 (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 162",
+        "$MOVEMENT_EMPTY_WEIGHT 1.620",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1989 1992",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39005",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_e200": {
+      "name": "Mercedes-Benz E 200 (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 200 (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 190",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 1.510",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 190,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        52.05,
+        91.1,
+        149.66,
+        190.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_e220": {
+      "name": "Mercedes-Benz E 220 (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 220 (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 200",
+        "$MOVEMENT_POWER_KW 110",
+        "$MOVEMENT_EMPTY_WEIGHT 1.530",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 200,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        54.79,
+        95.89,
+        157.53,
+        200.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_e250diesel": {
+      "name": "Mercedes-Benz E 250 Diesel (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 250 Diesel (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 180",
+        "$MOVEMENT_POWER_KW 83",
+        "$MOVEMENT_EMPTY_WEIGHT 1.560",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 180,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        49.32,
+        86.3,
+        141.78,
+        180.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_e280": {
+      "name": "Mercedes-Benz E 280 (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 280 (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 220",
+        "$MOVEMENT_POWER_KW 145",
+        "$MOVEMENT_EMPTY_WEIGHT 1.610",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 220,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        60.27,
+        105.48,
+        173.29,
+        220.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_e300diesel": {
+      "name": "Mercedes-Benz E 300 Diesel (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 300 Diesel (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 100",
+        "$MOVEMENT_EMPTY_WEIGHT 1.610",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        53.42,
+        93.49,
+        153.6,
+        195.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_e300turbodiesel": {
+      "name": "Mercedes-Benz E 300 Turbodiesel (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 300 Turbodiesel (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 195",
+        "$MOVEMENT_POWER_KW 108",
+        "$MOVEMENT_EMPTY_WEIGHT 1.620",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 195,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        53.42,
+        93.49,
+        153.6,
+        195.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    },
+    "s124_e320": {
+      "name": "Mercedes-Benz E 320 (S124)",
+      "script": [
+        "$TYPE VEHICLETYPE_ROAD",
+        "$NAME_STR \"Mercedes-Benz E 320 (S124)\"",
+        "$COST_USD 1",
+        "$MOVEMENT_SPEED 225",
+        "$MOVEMENT_POWER_KW 162",
+        "$MOVEMENT_EMPTY_WEIGHT 1.640",
+        "$MOVEMENT_HILL_SPEED 0.5",
+        "$MOVEMENT_HILL_ACCELERATION 0.5",
+        "$AVAILABLE 1993 1996",
+        "$RESOURCE_TRANSPORT_TYPE RESOURCE_TRANSPORT_PASSANGER",
+        "$RESOURCE_CAPACITY 5",
+        "$LOD1 lod1.nmf",
+        "$LODDISTANCE1 95",
+        "$LIGHT_FORWARD -0.61962 0.71310 2.28622",
+        "$LIGHT_FORWARD 0.61962 0.71310 2.28622",
+        "$LIGHT_BLINKER -0.77647 0.71412 2.23820",
+        "$LIGHT_BLINKER 0.77647 0.71412 2.23820",
+        "$LIGHT_BACKWARD -0.55337 0.69779 -2.30150",
+        "$LIGHT_BACKWARD 0.55337 0.69779 -2.30150",
+        "$LIGHT_BLINKER -0.74432 0.69779 -2.32930",
+        "$LIGHT_BLINKER 0.74432 0.69779 -2.32930",
+        "$PARTICLE_MOVEMENT vehicle_medium 0.42672 0.23974 -2.31639",
+        "$COUNTRY 39003",
+        "$SKILL_PERSONAL 1"
+      ],
+      "count": 16,
+      "speed": 225,
+      "siren": false,
+      "paint": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "gears": [
+        61.64,
+        107.88,
+        177.23,
+        225.0
+      ],
+      "dimensions": {
+        "length": 4.74,
+        "height": 1.54,
+        "axle_z": [
+          1.522,
+          -1.278
+        ],
+        "wheel_radius": 0.3316,
+        "track_half": [
+          0.7375,
+          0.717
+        ],
+        "tyre_width": 0.19488
+      }
+    }
+  },
+  "paints": {
+    "0": {
+      "rgb": "284c48",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "1": {
+      "rgb": "e4dcc7",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "2": {
+      "rgb": "8c2527",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "3": {
+      "rgb": "314764",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "4": {
+      "rgb": "9d9d94",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "5": {
+      "rgb": "313236",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "6": {
+      "rgb": "b6995b",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "7": {
+      "rgb": "637d8a",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "8": {
+      "rgb": "704533",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "9": {
+      "rgb": "1d2331",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "10": {
+      "rgb": "8ea49e",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "11": {
+      "rgb": "f1f3eb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "12": {
+      "rgb": "714250",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "13": {
+      "rgb": "423c35",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "14": {
+      "rgb": "a6b9cb",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    },
+    "15": {
+      "rgb": "5f7050",
+      "service": 0,
+      "seams": [
+        0.302,
+        0.523,
+        0.743
+      ]
+    }
+  }
+}
