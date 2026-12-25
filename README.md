@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz W124 · Part 2](previewimage.png)
 
+## History
+
+At Frankfurt in September 1985, Mercedes-Benz revealed the estate version of its new 124 series. The sloping rear pillars carried the saloon’s aerodynamic shape through to a wide tailgate. Behind it, the **S124** concealed several ideas that made the car particularly useful to families.
+
+Opening a rear door released the corresponding section of the split rear seat for folding. An optional pair of rear-facing seats could be stowed under the luggage floor, allowing the estate to carry seven people. Hydropneumatic self-levelling at the rear kept the car at its intended ride height as the load changed.
+
+The range included four-, five- and six-cylinder diesels as well as the petrol-engined estates. The 300 TD Turbo combined a six-cylinder turbodiesel with the full carrying capacity of the estate body. After the 1993 change to E-Class badging, the estate continued in production into 1996, outlasting the original saloon.
+
 ## Installation
 
 1. [Download 900001124.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-W124-Part-2/raw/refs/heads/main/production/900001124.zip).
